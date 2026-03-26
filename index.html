@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BurgerShop — Délices & saveurs</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- FEUILLE DE STYLE -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- META POUR LES RÉSEAUX SOCIAUX (optionnel) -->
+  <meta name="description" content="BurgerShop — Les meilleurs burgers : classiques, bacon & cheese, veggie. Livraison & à emporter.">
+</head>
+<body>
+
+  <!-- ===== HEADER (fixe) ===== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">
+        <span class="logo-text">BurgerShop</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#home" class="nav-link">Accueil</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">À propos</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#checkout" class="nav-link cta">Commander</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="cart-btn" class="cart-btn" aria-haspopup="dialog" aria-controls="cart-modal">
+          panier <span id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO (section "Accueil") ===== -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Les meilleurs burgers<br><span class="accent">faits maison</span> en ville</h1>
+        <p class="lead">Buns dorés, viande juteuse, sauces maison — à emporter ou livrés rapidement.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Voir le menu</a>
+          <a href="#about" class="btn btn-secondary">Notre histoire</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <!-- Remplace l'image hero.jpg par ton image réelle -->
+        <img src="./image, logo et favicon/img11.webp" alt="Burgers délicieux" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU (section "Menu") ===== -->
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="section-title">Notre menu</h2>
+      <p class="section-sub">Des classiques aux recettes originales — choisissez et ajoutez au panier.</p>
+
+      <!-- grille de produits (disposition identique à la maquette) -->
+      <div class="grid products-grid">
+
+        <!-- Card produit (duplique / modifie pour ajouter d'autres produits) -->
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/img12.webp" alt="Burger Classique" />
+            <div class="badge">Best-seller</div>
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Burger Classique</h3>
+            <p class="product-desc">Steak, cheddar, salade, tomates, sauce maison.</p>
+            <div class="product-foot">
+              <span class="price">8,50 €</span>
+              <button class="btn btn-add" data-name="Burger Classique" data-price="8.50">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/4.jpeg " alt="Bacon & Cheese" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Bacon & Cheese</h3>
+            <p class="product-desc">Bacon croustillant, double cheddar, oignons caramélisés.</p>
+            <div class="product-foot">
+              <span class="price">10,00 €</span>
+              <button class="btn btn-add" data-name="Bacon & Cheese" data-price="10.00">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/img1.webp" alt="Veggie Delight" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Veggie Delight</h3>
+            <p class="product-desc">Galette de légume, salade, avocat, sauce yaourt.</p>
+            <div class="product-foot">
+              <span class="price">9,00 €</span>
+              <button class="btn btn-add" data-name="Veggie Delight" data-price="9.00">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- exemple d'autres produits pour remplir la grille -->
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/img3.webp" alt="Spicy Fire" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Becon fraise</h3>
+            <p class="product-desc">Piment jalapeño, sauce épicée, cheddar fondu.</p>
+            <div class="product-foot">
+              <span class="price">10,50 €</span>
+              <button class="btn btn-add" data-name="Spicy Fire" data-price="10.50">Ajouter</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/img11.webp" alt="Spicy Fire" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Spicy Fire</h3>
+            <p class="product-desc">Piment jalapeño, sauce épicée, cheddar fondu.</p>
+            <div class="product-foot">
+              <span class="price">10,50 €</span>
+              <button class="btn btn-add" data-name="Spicy Fire" data-price="10.50">Ajouter</button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card">
+          <div class="media">
+            <img src="./image, logo et favicon/img10.webp" alt="Spicy Fire" />
+          </div>
+          <div class="product-body">
+            <h3 class="product-title">Spicy Fire</h3>
+            <p class="product-desc">Piment jalapeño, sauce épicée, cheddar fondu.</p>
+            <div class="product-foot">
+              <span class="price">10,50 €</span>
+              <button class="btn btn-add" data-name="Spicy Fire" data-price="10.50">Ajouter</button>
+            </div>
+          </div>
+        </article>
+
+      </div> <!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ===== À PROPOS (section "About") ===== -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-text">
+        <h2>Notre histoire</h2>
+        <p>Depuis 2015, BurgerShop prépare des burgers avec des ingrédients sourcés localement. Qualité, goût et convivialité sont notre priorité.</p>
+        <ul class="features">
+          <li>Ingrédients frais</li>
+          <li>Sauces maison</li>
+          <li>Livraison rapide</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Réserver / Contact</a>
+      </div>
+      <div class="about-media">
+        <img src="./image, logo et favicon/ai-generated-9032231.jpg" alt="Equipe BurgerShop" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHECKOUT (section "Commander") - simple bloc visuel ===== -->
+  <section id="checkout" class="section checkout-section">
+    <div class="container">
+      <h2>Commande & Paiement</h2>
+      <p>Récapitulatif rapide — paiement simulé (prototype).</p>
+
+      <div class="checkout-grid">
+        <div class="checkout-cart">
+          <h3>Votre panier</h3>
+          <ul id="cart-items" class="cart-list"></ul>
+          <div class="checkout-total">
+            Total : <strong><span id="cart-total">0.00</span> €</strong>
+          </div>
+          <div class="checkout-actions">
+            <button id="clear-cart" class="btn btn-secondary">Vider le panier</button>
+            <button id="place-order" class="btn btn-primary">Valider la commande</button>
+          </div>
+        </div>
+
+        <form id="order-form" class="checkout-form" action="#" onsubmit="return false;">
+          <h3>Vos informations</h3>
+          <label>
+            Nom complet
+            <input type="text" id="customer-name" required placeholder="Ex: Frank Nzoche">
+          </label>
+          <label>
+            Téléphone
+            <input type="tel" id="customer-phone" required placeholder="+237 ...">
+          </label>
+          <label>
+            Adresse de livraison
+            <textarea id="customer-address" rows="3" required placeholder="Adresse, ville"></textarea>
+          </label>
+          <button id="fake-pay" class="btn btn-primary" type="button">Payer (simulation)</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT (section "Contact") ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>Questions, livraisons ou réservations — écrivez-nous.</p>
+        <p><strong>Tél :</strong> +237 6 53 36 63 04</p>
+        <p><strong>Email :</strong> contact@burgershop.local</p>
+      </div>
+      <form id="contact-form" class="contact-form" action="#" onsubmit="return false;">
+        <label>Nom<input type="text" placeholder="Votre nom" required></label>
+        <label>Email<input type="email" placeholder="Votre email" required></label>
+        <label>Message<textarea rows="4" placeholder="Votre message" required></textarea></label>
+        <button class="btn btn-primary" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> BurgerShop — Tous droits réservés — Groupe9 e-commerce - IUT DOUALA </div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Instagram">Whatsapp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MODALE PANIER (accessible depuis header) ===== -->
+  <div id="cart-modal" class="cart-modal" role="dialog" aria-modal="true" aria-hidden="true" style="display:none;">
+    <div class="cart-modal-inner">
+      <header class="cart-modal-header">
+        <h2>Votre panier</h2>
+        <button id="close-cart" class="icon-btn" aria-label="Fermer panier">✖</button>
+      </header>
+      <div class="cart-modal-body">
+        <ul id="cart-items-modal" class="cart-list"></ul>
+        <div class="cart-modal-foot">
+          <div>Total : <strong><span id="cart-total-modal">0.00</span> €</strong></div>
+          <div class="modal-actions">
+            <button id="modal-clear" class="btn btn-outline">Vider</button>
+            <a href="#checkout" id="go-checkout" class="btn btn-primary">Commander</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+</body>
+</html>
